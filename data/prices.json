@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:51:28.265Z",
+  "updatedAt": "2026-12-10T14:44:50.689Z",
   "shops": [
     {
       "id": "access",
@@ -16,7 +16,7 @@
       "url": "https://jr-sale.com/",
       "delivery": "番号をメールで即納",
       "price": 4000,
-      "checkedAt": "2026-12-09T11:51:27.701Z",
+      "checkedAt": "2026-12-10T14:44:40.205Z",
       "stale": false
     },
     {
@@ -33,8 +33,8 @@
       "name": "株優エクスプレス",
       "url": "https://www.life1.co.jp/code/jre-buy/",
       "delivery": "番号をメールで即納",
-      "price": 4300,
-      "checkedAt": "2026-12-09T11:51:25.812Z",
+      "price": 4350,
+      "checkedAt": "2026-12-10T14:44:38.080Z",
       "stale": false
     }
   ]
