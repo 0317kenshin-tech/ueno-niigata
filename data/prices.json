@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:36:50.052Z",
+  "updatedAt": "2026-12-20T05:30:06.645Z",
   "shops": [
     {
       "id": "access",
@@ -16,8 +16,8 @@
       "url": "https://jr-sale.com/",
       "delivery": "番号をメールで即納",
       "price": 4000,
-      "checkedAt": "2026-12-16T11:52:24.406Z",
-      "stale": true
+      "checkedAt": "2026-12-20T05:30:05.801Z",
+      "stale": false
     },
     {
       "id": "ranger",
@@ -25,8 +25,8 @@
       "url": "https://www.ticketlife.jp/kaitai/2302/",
       "delivery": "郵送",
       "price": 4200,
-      "checkedAt": "2026-12-14T14:43:25.683Z",
-      "stale": true
+      "checkedAt": "2026-12-20T05:30:06.644Z",
+      "stale": false
     },
     {
       "id": "kabuyu",
@@ -34,7 +34,7 @@
       "url": "https://www.life1.co.jp/code/jre-buy/",
       "delivery": "番号をメールで即納",
       "price": 4400,
-      "checkedAt": "2026-12-19T05:36:38.640Z",
+      "checkedAt": "2026-12-20T05:30:04.267Z",
       "stale": false
     }
   ]
