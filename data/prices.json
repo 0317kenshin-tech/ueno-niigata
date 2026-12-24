@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:24:18.590Z",
+  "updatedAt": "2026-12-24T06:34:04.652Z",
   "shops": [
     {
       "id": "access",
@@ -17,7 +17,7 @@
       "delivery": "番号をメールで即納",
       "price": 4000,
       "checkedAt": "2026-12-23T06:24:18.099Z",
-      "stale": false
+      "stale": true
     },
     {
       "id": "ranger",
@@ -34,7 +34,7 @@
       "url": "https://www.life1.co.jp/code/jre-buy/",
       "delivery": "番号をメールで即納",
       "price": 4400,
-      "checkedAt": "2026-12-23T06:24:16.327Z",
+      "checkedAt": "2026-12-24T06:33:53.109Z",
       "stale": false
     }
   ]
